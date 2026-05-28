@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "invoicevrocess",
+        "uuid": 3427424,
+        "checksum": "ci6mq"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": false,
+        "mode": "staging"
+    }
+}
